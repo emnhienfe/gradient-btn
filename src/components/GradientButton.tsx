@@ -1,9 +1,10 @@
 "use client";
 
 import React from "react";
+
 import { Button } from "@/components/ui/button";
-import styles from "@/styles/modules/Button.module.css";
 import { cn } from "@/lib/utils";
+import styles from "@/styles/modules/Button.module.css";
 
 interface GradientButtonProps {
   variant?: "primary" | "secondary" | "success" | "warning" | "danger";
@@ -33,9 +34,9 @@ export const GradientButton: React.FC<GradientButtonProps> = ({
   return (
     <Button
       className={cn(buttonClasses, sizeClasses[size])}
-      onClick={onClick}
       disabled={disabled}
       variant="ghost"
+      onClick={onClick}
     >
       {children}
     </Button>
